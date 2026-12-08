@@ -33,7 +33,6 @@ We built the working prototype in a single day and presented it to the jury on t
 <table>
   <tr>
     <td width="50%"><img src="docs/images/team-first-place.jpg" alt="The NeuraCity team holding the 1st place award at the Human-Centered Cities hackathon" /></td>
-    <td width="50%"><img src="docs/images/certificate.jpg" alt="1st place certificate from the Youth Foundation of the Republic of Azerbaijan and the National Artificial Intelligence Center" /></td>
   </tr>
   <tr>
     <td align="center"><sub>The team with the 1st place award</sub></td>
