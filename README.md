@@ -36,7 +36,6 @@ We built the working prototype in a single day and presented it to the jury on t
   </tr>
   <tr>
     <td align="center"><sub>The team with the 1st place award</sub></td>
-    <td align="center"><sub>1st place certificate</sub></td>
   </tr>
 </table>
 
